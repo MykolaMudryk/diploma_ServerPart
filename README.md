@@ -3,7 +3,7 @@ Software component run on Raspberry Pi server
 
 In the process of development Raspberry Pi, Python, PyCharm Professional IDE and console interface were used.
 
-In order to run this application you have to connect all needed sensors (DHT11 and MQ-135) to Raspberry Pi. 
+In order to run this application you have to connect the DHT11 sensor to Raspberry Pi. 
 After that, make sure that your network address is static. And, run system by command (as example):
 
 'python3 main.py <DHT sensor> <GPIO> <alarm> <time> <quickstart>' ('python3 main.py 11 4 on 15 off).
